@@ -52,7 +52,7 @@
   .proj.soon{border-style:dashed;justify-content:center;align-items:center;text-align:center;min-height:300px;color:var(--muted)}
   .proj.soon .big{font-size:34px;color:var(--accent)}
 
-  .skills{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .skills{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
   .skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
   .skill h3{margin:0 0 8px;font-size:16px}
   .skill ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
@@ -99,7 +99,7 @@
   <section id="projects">
     <div class="wrap">
       <h2>Projects</h2>
-      <p class="sub">Each project comes with an interactive map you can explore in the browser.</p>
+      <p class="sub">Each project comes with an interactive map or 3D viewer you can explore in the browser.</p>
       <div class="projects">
         <a class="proj" href="mornag-land-cover/">
           <img src="assets/img/mornag-thumb.jpg" alt="Mornag land-cover app" loading="lazy">
@@ -107,6 +107,14 @@
             <h3>Mornag Plain · Land Cover 1985–2023</h3>
             <p>38 years of urban growth, agriculture and drought mapped from Landsat and Sentinel-2, comparing Random Forest, CART and SVM.</p>
             <div class="chips"><span>Earth Engine</span><span>Machine learning</span><span>Landsat</span><span>Sentinel-2</span><span>Live app</span></div>
+          </div>
+        </a>
+        <a class="proj" href="geosite_viewer/">
+          <img src="assets/img/geosite-thumb.jpg" alt="3D model of the Dragon's Head dripstone, Baradla Cave" loading="lazy" style="object-position:50% 50%">
+          <div class="body">
+            <h3>Geosite Viewer · 3D Geoheritage</h3>
+            <p>Interactive web app to explore geological heritage sites from Hungary and Europe as 3D models, with guided tours, a site map and geology notes.</p>
+            <div class="chips"><span>three.js</span><span>3D models</span><span>Leaflet</span><span>OpenStreetMap</span><span>Live app</span></div>
           </div>
         </a>
         <div class="proj soon">
@@ -128,6 +136,7 @@
         <div class="skill"><h3>Remote sensing</h3><ul><li>Landsat, Sentinel-2, SPOT</li><li>Spectral indices (NDVI, MNDWI, EBBI…)</li><li>Change detection</li></ul></div>
         <div class="skill"><h3>Google Earth Engine</h3><ul><li>JavaScript API</li><li>Earth Engine Apps (ui)</li><li>Large-scale image processing</li></ul></div>
         <div class="skill"><h3>Machine learning</h3><ul><li>Random Forest, CART, SVM</li><li>Accuracy assessment (confusion matrix, Kappa)</li></ul></div>
+        <div class="skill"><h3>Web mapping &amp; 3D</h3><ul><li>Leaflet, OpenStreetMap</li><li>three.js 3D viewers</li><li>GitHub Pages deployment</li></ul></div>
         <div class="skill"><h3>GIS &amp; surveying</h3><ul><li>ArcGIS</li><li>Thematic cartography</li><li>GPS field surveys (Trimble Juno)</li></ul></div>
       </div>
     </div>
