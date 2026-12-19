@@ -48,6 +48,7 @@
   .proj h3{margin:0;font-size:19px}
   .proj p{margin:0;color:var(--muted);font-size:15px}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+  .status{align-self:flex-start;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#9a5b00;background:#fff3df;padding:3px 9px;border-radius:999px}
   .chips span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--accent-2);color:var(--accent);font-weight:600}
   .proj.soon{border-style:dashed;justify-content:center;align-items:center;text-align:center;min-height:300px;color:var(--muted)}
   .proj.soon .big{font-size:34px;color:var(--accent)}
@@ -84,8 +85,8 @@
     <div>
       <div class="eyebrow">Topography &amp; Geomatics Engineer</div>
       <h1>Turning satellite data into maps that explain change.</h1>
-      <p class="lead">I work on remote sensing, Google Earth Engine and GIS: land-cover mapping,
-        machine-learning classification and spatio-temporal analysis of landscapes in Tunisia.</p>
+      <p class="lead">I work on remote sensing, Google Earth Engine and GIS: land-cover mapping and
+        machine-learning classification, and now interactive 3D visualization of geoheritage on the web.</p>
       <div class="btns">
         <a class="btn primary" href="#projects">See my projects</a>
         <a class="btn ghost" href="https://github.com/YasmineGarsaa">GitHub profile ↗</a>
@@ -112,8 +113,9 @@
         <a class="proj" href="geosite_viewer/">
           <img src="assets/img/geosite-thumb.jpg" alt="3D model of the Dragon's Head dripstone, Baradla Cave" loading="lazy" style="object-position:50% 50%">
           <div class="body">
+            <span class="status">Ongoing · Master's thesis</span>
             <h3>Geosite Viewer · 3D Geoheritage</h3>
-            <p>Interactive web app to explore geological heritage sites from Hungary and Europe as 3D models, with guided tours, a site map and geology notes.</p>
+            <p>A user-friendly browser app that makes 3D geoheritage models accessible to students, geotourists and the public: geosite catalogue, interactive map, embedded 3D viewer and geological annotations.</p>
             <div class="chips"><span>three.js</span><span>3D models</span><span>Leaflet</span><span>OpenStreetMap</span><span>Live app</span></div>
           </div>
         </a>
@@ -148,6 +150,13 @@
         <h2>About</h2>
         <p>I am a Topography &amp; Geomatics engineer, graduated from the École Supérieure d'Ingénieurs de Medjez El Bab (ESIM), Tunisia.</p>
         <p>My final-year project at CERTE studied 38 years of land-cover change in the Mornag plain using satellite imagery and machine learning in Google Earth Engine.</p>
+        <p>I am currently working on my master's thesis, <em>Design and Evaluation of a Web-Based Platform for Interactive 3D Geoheritage Visualization</em>.
+          Online tools for exploring 3D models of geological formations are mostly built for specialists, so I am designing a browser application
+          that opens this content to geoscience students, geotourists and the general public.</p>
+        <p>The project combines a structured comparison of 3D web platforms (Sketchfab, Google model-viewer, three.js, Potree, V3Geo) on format support,
+          annotations, hosting cost, mobile performance and sustainability; iterative development of the
+          <a href="geosite_viewer/">Geosite Viewer</a>; and a usability study with students, researchers and the public, using task success, completion
+          time and think-aloud feedback.</p>
       </div>
       <div>
         <h2>Contact</h2>
